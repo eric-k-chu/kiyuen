@@ -1,12 +1,3 @@
 # kiyuen
 
-Personal portfolio site.
-
-### dev
-```sh
-bun dev
-```
-### build
-```sh
-bun make
-```
+Personal portfolio site — single static HTML page, zero dependencies, zero JS.
