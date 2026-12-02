@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="sitemap" href="/sitemap.xml" />
+    <link rel="canonical" href="https://www.kiyuen.dev/" />
+
+    <title>kiyuen</title>
+    <meta name="description" content="My career as a software engineer." />
+    <meta
+      name="keywords"
+      content="software engineer, full stack developer, programming, coding, portfolio"
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.kiyuen.dev/" />
+    <meta property="og:title" content="kiyuen" />
+    <meta
+      property="og:description"
+      content="My career as a software engineer."
+    />
+    <meta
+      property="og:image"
+      content="https://www.kiyuen.dev/images/thumb/home.png"
+    />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.kiyuen.dev/" />
+    <meta property="twitter:title" content="kiyuen" />
+    <meta
+      property="twitter:description"
+      content="My career as a software engineer."
+    />
+    <meta
+      property="twitter:image"
+      content="https://www.kiyuen.dev/images/thumb/home.png"
+    />
+
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #fbf1c7;
+        --bg1: #ebdbb2;
+        --fg: #3c3836;
+        --fg0: #282828;
+        --fg4: #7c6f64;
+        --blue: #458588;
+        --green: #98971a;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #282828;
+          --bg1: #3c3836;
+          --fg: #ebdbb2;
+          --fg0: #fbf1c7;
+          --fg4: #a89984;
+          --blue: #83a598;
+          --green: #b8bb26;
+        }
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html,
+      body {
+        height: 100%;
+      }
+
+      body {
+        font-family:
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          Roboto,
+          sans-serif;
+        background: var(--bg);
+        color: var(--fg);
+        line-height: 1.4;
+        min-height: 100dvh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1.25rem;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      main {
+        width: 100%;
+        max-width: 34rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1.75rem;
+      }
+
+      header {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      h1 {
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: var(--fg0);
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+      }
+
+      .title {
+        font-size: 0.875rem;
+        color: var(--fg4);
+        text-transform: uppercase;
+      }
+
+      nav {
+        display: flex;
+        gap: 1rem;
+        font-size: 0.875rem;
+      }
+
+      a {
+        color: var(--green);
+        text-decoration: none;
+      }
+
+      a:hover,
+      a:focus-visible {
+        text-decoration: underline;
+      }
+
+      .career {
+        list-style: none;
+        border-top: 1px solid var(--bg1);
+      }
+
+      .career li {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.65rem 0;
+        border-bottom: 1px solid var(--bg1);
+      }
+
+      .role {
+        display: flex;
+        flex-direction: column;
+        gap: 0.1rem;
+      }
+
+      .description {
+        font-size: 0.9375rem;
+        font-weight: 600;
+        color: var(--blue);
+      }
+
+      .institution {
+        font-size: 0.8125rem;
+        color: var(--fg);
+      }
+
+      .tech {
+        font-size: 0.75rem;
+        color: var(--fg4);
+        margin-top: 0.15rem;
+      }
+
+      .dates {
+        font-size: 0.75rem;
+        color: var(--fg4);
+        white-space: nowrap;
+        font-variant-numeric: tabular-nums;
+      }
+
+      footer {
+        font-size: 0.75rem;
+        color: var(--fg4);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <h1>Eric K Chu</h1>
+          <p class="title">Software Engineer</p>
+        </div>
+        <nav aria-label="Links">
+          <a
+            href="https://github.com/eric-k-chu"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/eric-k-chu"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </nav>
+      </header>
+
+      <ul class="career">
+        <li>
+          <div class="role">
+            <span class="description">Software Engineer</span>
+            <span class="institution">Terros</span>
+            <span class="tech"
+              >AWS &middot; TypeScript &middot; Kotlin &middot; Swift</span
+            >
+          </div>
+          <span class="dates">APR 2024 &ndash; Present</span>
+        </li>
+        <li>
+          <div class="role">
+            <span class="description">Web Developer</span>
+            <span class="institution">Randy Mark Auctioneer</span>
+          </div>
+          <span class="dates">FEB 2024 &ndash; MAR 2024</span>
+        </li>
+        <li>
+          <div class="role">
+            <span class="description">Bootcamp TA</span>
+            <span class="institution">LearningFuze</span>
+          </div>
+          <span class="dates">JAN 2024 &ndash; APR 2024</span>
+        </li>
+        <li>
+          <div class="role">
+            <span class="description">Web Bootcamp</span>
+            <span class="institution">LearningFuze</span>
+          </div>
+          <span class="dates">AUG 2023 &ndash; DEC 2023</span>
+        </li>
+        <li>
+          <div class="role">
+            <span class="description">B.S in Comp Sci</span>
+            <span class="institution">CSU Fullerton</span>
+          </div>
+          <span class="dates">AUG 2018 &ndash; AUG 2022</span>
+        </li>
+      </ul>
+
+      <footer>
+        <p>&copy; <time datetime="2026">2026</time> Eric K Chu</p>
+      </footer>
+    </main>
+  </body>
+</html>
